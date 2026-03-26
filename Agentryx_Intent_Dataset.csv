@@ -1,0 +1,101 @@
+prompt,true_intent,Target_Persona
+Write a React component for the agent property listing dashboard.,code,Technical (Developer)
+Debug this Node.js memory leak in the property fetch route.,code,Technical (Developer)
+Create a MongoDB aggregation pipeline to find the top performing agents.,code,Technical (Developer)
+Implement JWT authentication for the real estate agent login.,code,Technical (Developer)
+Why is my useEffect hook triggering an infinite loop when fetching listings?,code,Technical (Developer)
+Write a Jest unit test for the user registration controller.,code,Technical (Developer)
+Generate a Mongoose schema for the property model.,code,Technical (Developer)
+Review this Express router pull request and suggest security improvements.,code,Technical (Developer)
+Create a Tailwind CSS grid layout for the responsive dashboard.,code,Technical (Developer)
+How do I optimize this React Context provider to prevent re-renders?,code,Technical (Developer)
+Write an API endpoint to upload property images to AWS S3.,code,Technical (Developer)
+Implement rate limiting on the login API.,code,Technical (Developer)
+Create a custom React hook for handling form state in the add property modal.,code,Technical (Developer)
+Fix the CORS error I'm getting from the frontend client.,code,Technical (Developer)
+Write a SQL migration script to add a status column to the agents table.,code,Technical (Developer)
+Generate the Redux slice for managing user authentication state.,code,Technical (Developer)
+How do I handle WebSocket connections for real-time chat between agents and clients?,code,Technical (Developer)
+Refactor this nested callback hell into async/await.,code,Technical (Developer)
+Write a Dockerfile for the Node.js backend service.,code,Technical (Developer)
+Implement a search functionality with pagination in React.,code,Technical (Developer)
+Write a PRD for the new agent onboarding flow.,doc,Non-Technical (PM)
+Generate user stories for the property search filtering feature.,doc,Non-Technical (PM)
+What are the acceptance criteria for a successful password reset?,doc,Non-Technical (PM)
+Draft the API documentation for the /api/properties endpoint.,doc,Non-Technical (PM)
+Write a release note for the Agentryx v1.2 deployment.,doc,Non-Technical (PM)
+Document the database schema for the user and roles tables.,doc,Non-Technical (PM)
+Create an epic for the new reporting and analytics module.,doc,Non-Technical (PM)
+Define the user personas for the real estate management platform.,doc,Non-Technical (PM)
+Outline the non-functional requirements for the payment gateway.,doc,Non-Technical (PM)
+Draft a technical spec for migrating the image processing to a background worker.,doc,Non-Technical (PM)
+Write a user manual section explaining how to assign leads to agents.,doc,Non-Technical (PM)
+Create a template for bug reports in Jira.,doc,Non-Technical (PM)
+Document the steps required to set up the local development environment.,doc,Non-Technical (PM)
+Generate a feature specification document for the interactive map view.,doc,Non-Technical (PM)
+Write out the compliance requirements for handling user data.,doc,Non-Technical (PM)
+Draft a system architecture document detailing the MERN stack components.,doc,Non-Technical (PM)
+What should be included in the QA test plan for this sprint?,doc,Non-Technical (PM)
+Write a changelog entry for the recent UI overhaul.,doc,Non-Technical (PM)
+Document the error codes and their meanings for the mobile app developers.,doc,Non-Technical (PM)
+Create a stakeholder presentation outline for the Q3 roadmap.,doc,Non-Technical (PM)
+Summarize the weekly engineering standup meeting.,meeting,Non-Technical (PM)
+Create an agenda for the client kickoff sync next Monday.,meeting,Non-Technical (PM)
+What were the action items discussed in yesterday's sync?,meeting,Non-Technical (PM)
+Extract the key decisions made during the sprint 4 retrospective.,meeting,Non-Technical (PM)
+Generate minutes for the board meeting from this raw transcript.,meeting,Non-Technical (PM)
+Who is assigned to the API blocker discussed in the daily scrum?,meeting,Non-Technical (PM)
+Summarize this client feedback call into a concise bulleted list.,meeting,Non-Technical (PM)
+Draft an email summarizing the production outage post-mortem.,meeting,Non-Technical (PM)
+What topics do we need to cover in tomorrow's sprint planning session?,meeting,Non-Technical (PM)
+Transcribe and summarize the product demo feedback session.,meeting,Non-Technical (PM)
+Extract all dates and deadlines mentioned in the project status meeting.,meeting,Non-Technical (PM)
+Create a list of questions that were left unanswered in the town hall.,meeting,Non-Technical (PM)
+Summarize the architectural debate from the engineering sync.,meeting,Non-Technical (PM)
+Generate a quick recap of the 1-on-1 meeting notes.,meeting,Non-Technical (PM)
+What are the main takeaways from the design review meeting?,meeting,Non-Technical (PM)
+Draft a meeting invite for the emergency bug triage.,meeting,Non-Technical (PM)
+Compile the individual updates from the async standup thread.,meeting,Non-Technical (PM)
+Summarize the vendor negotiation call.,meeting,Non-Technical (PM)
+Extract the risks identified during the risk assessment workshop.,meeting,Non-Technical (PM)
+Create a follow-up checklist based on the strategy meeting.,meeting,Non-Technical (PM)
+How long will it take to build the real-time chat feature?,estimation,Cross-Functional
+Estimate the sprint points for the MongoDB database migration.,estimation,Cross-Functional
+What is the budget required for 3 developers working for 6 months?,estimation,Cross-Functional
+Calculate the required person-months for the Agentryx MVP launch.,estimation,Cross-Functional
+What is our projected velocity for the upcoming sprint?,estimation,Cross-Functional
+Give me a cost breakdown for hosting the MERN stack on AWS for a year.,estimation,Cross-Functional
+Estimate the effort required to implement role-based access control (RBAC).,estimation,Cross-Functional
+How many hours should we allocate for QA testing this release?,estimation,Cross-Functional
+Provide a timeline for the dashboard UI redesign phase.,estimation,Cross-Functional
+Is a 2-week deadline realistic for the Google Maps API integration?,estimation,Cross-Functional
+How many story points is the user profile picture upload feature?,estimation,Cross-Functional
+"Estimate the cloud infrastructure costs for 10,000 active monthly users.",estimation,Cross-Functional
+How long will the security audit take?,estimation,Cross-Functional
+Break down the hourly estimate for the backend refactoring.,estimation,Cross-Functional
+What's the timeline impact if we switch from REST to GraphQL now?,estimation,Cross-Functional
+Estimate the resource requirements for the load testing phase.,estimation,Cross-Functional
+How much time should be padded for bug fixing in the final week?,estimation,Cross-Functional
+Provide a high-level cost estimate for adding a mobile app component later.,estimation,Cross-Functional
+How many sprints will it take to clear the current technical debt?,estimation,Cross-Functional
+Estimate the training time required for new agents to learn the system.,estimation,Cross-Functional
+Plan the complete project from requirements to deployment for the new module.,multi,Cross-Functional
+Give me the full project breakdown and timeline for the Agentryx launch.,multi,Cross-Functional
+"Generate a complete project proposal including docs, time estimates, and team size.",multi,Cross-Functional
+Outline the entire lifecycle for the real estate MVP.,multi,Cross-Functional
+"Give me the master plan: PRDs, estimated budget, and initial codebase setup.",multi,Cross-Functional
+Act as a full project team and draft everything needed for the new notification service.,multi,Cross-Functional
+Create a comprehensive project roadmap for Q3 including resource allocation.,multi,Cross-Functional
+Walk me through the end-to-end implementation plan for the new data pipeline.,multi,Cross-Functional
+"Generate a full sprint plan, including user stories, point estimations, and dev tasks.",multi,Cross-Functional
+"Draft a complete project charter with requirements, timelines, and meeting cadences.",multi,Cross-Functional
+"Give me a 360-degree view of the property listing feature: specs, code architecture, and delivery date.",multi,Cross-Functional
+Outline everything needed to take the system from beta to production.,multi,Cross-Functional
+"Provide a unified plan covering backend architecture, frontend UI, and QA timelines.",multi,Cross-Functional
+Generate a comprehensive strategy document for the upcoming scale-up phase.,multi,Cross-Functional
+Create a full technical and business proposal for the investor meeting.,multi,Cross-Functional
+"Map out the entire workflow for adding a new payment tier, from spec to release.",multi,Cross-Functional
+"Deliver a complete project scaffolding: architecture doc, sprint schedule, and initial tasks.",multi,Cross-Functional
+Give me the holistic plan for handling the tech debt while delivering new features.,multi,Cross-Functional
+Draft the complete onboarding blueprint for new developer hires.,multi,Cross-Functional
+"Synthesize a master schedule combining engineering, design, and product management tracks.",multi,Cross-Functional
